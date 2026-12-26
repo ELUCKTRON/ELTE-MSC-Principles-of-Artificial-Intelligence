@@ -1,0 +1,78 @@
+# University material is not included.
+# (Written as two lines so single files can be allowed below; a plain "university/" would block that.)
+university/**
+!university/**/
+# University files that are included:
+
+# Local working folders and originals
+~$*
+_unsorted/
+_duplicates/
+*.original.*
+
+# Videos never go to GitHub
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wmv
+*.m4v
+
+# Local organizer files
+.organizer-undo-*.json
+.study-state.json
+
+# Secrets, third-party libraries and build output (never uploaded)
+.env
+*.pcap
+vendor/
+**/storage/framework/
+**/storage/logs/
+bin/
+obj/
+.vs/
+node_modules/
+__pycache__/
+.pixi/
+.idea/
+target/
+TestResults/
+.ipynb_checkpoints/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.exe
+*.class
+*.o
+
+# Database files
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.db
+*.db3
+*.db-journal
+*.db-wal
+*.db-shm
+*.s3db
+*.sl3
+*.mdb
+*.accdb
+*.mdf
+*.ldf
+*.ndf
+*.frm
+*.ibd
+*.dump
+*.dmp
+*.mv.db
+*.kdbx
+
+# This course
+*.zip
+
+# Local check files (not uploaded)
+SECURITY.md
+.security-check.json
